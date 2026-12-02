@@ -1,0 +1,28 @@
+{
+  "privacyPolicy": {
+    "rawPayloadPersistence": false,
+    "ephemeralBufferZeroed": true,
+    "storageFormat": "SHA256_HASH_AND_FEATURE_TELEMETRY_ONLY"
+  },
+  "federatedModel": {
+    "modelVersion": "TS-FUSION-v2.4.0",
+    "roundNumber": 142,
+    "participatingNodes": 18,
+    "globalAccuracy": 97.4,
+    "falsePositiveRate": 1.8,
+    "blockThreshold": 62,
+    "weights": {
+      "nlp": 0.36,
+      "voice": 0.24,
+      "visionSandbox": 0.26,
+      "metadataAuth": 0.14
+    },
+    "feedbackCounters": {
+      "confirmedThreats": 412,
+      "falsePositives": 19,
+      "totalReviews": 431
+    },
+    "lastUpdated": "2026-12-02T18:01:02.079Z"
+  },
+  "auditLogs": []
+}
